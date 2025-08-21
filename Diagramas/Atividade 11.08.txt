@@ -1,0 +1,8 @@
+Consiultar Produto
+Consultar estoque
+adicionar produto ao perdido
+se houver mais produto consultar produto
+se não fechar pedido
+
+Emitir nota fiscal
+ao mesmo tempo confirmar pagamento e separar produto
